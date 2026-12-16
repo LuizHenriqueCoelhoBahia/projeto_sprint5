@@ -30,3 +30,9 @@ O aplicativo utiliza o conjunto de dados `vehicles_us.csv` e permite visualizar 
 
    `streamlit run app.py`
 
+
+## Aplicativo Publicado
+
+Acesse o aplicativo pelo link abaixo:
+
+https://projeto-sprint5-28iw.onrender.com
